@@ -1,6 +1,0 @@
-{
-  "name": "StoryLearn",
-  "description": "Turn any difficult topic into an unforgettable story with interactive analogies, visual concept maps, and AI-powered storytelling.",
-  "requestFramePermissions": ["microphone"],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
